@@ -1,0 +1,1 @@
+Quantum Error Mitigation: prevent cascading noise errors across qubits. Pure-stdlib Python simulation of depolarizing, bit-flip, phase-flip and damping channels, readout calibration with matrix inversion, and zero-noise extrapolation (linear + Richardson), plus Shor circuit-prep period finding for N=15 and N=21. No hardware, no deps. Runs anywhere.

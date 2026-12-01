@@ -1,0 +1,2 @@
+# No third-party dependencies. Quantum Error Mitigation runs on the
+# Python 3 standard library only (simulated math, no qiskit required).

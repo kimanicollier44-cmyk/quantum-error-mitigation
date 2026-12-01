@@ -1,0 +1,1 @@
+{"noise":{"amplitude_damping":0.03,"bit_flip":0.01,"depolarizing":0.02,"phase_flip":0.01},"readout":{"e0":[0.03,0.04],"e1":[0.05,0.06]},"shor":{"default_a":7,"default_n":15},"zne":{"methods":["linear","richardson"],"scale_factors":[1.0,1.5,2.0,2.5,3.0],"theta":1.1}}
